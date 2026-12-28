@@ -1,5 +1,26 @@
 # Rock vs Mine Prediction
 
+## Problem, solution & my contribution
+
+### Problem
+The sonar dataset represents each observation as 60 numerical measurements. Interpreting a row of feature values directly does not provide a convenient way for a user to obtain a rock-versus-mine classification.
+
+### Solution
+I built a machine-learning classification workflow and wrapped the saved model in a Streamlit interface so a user can submit the feature values and receive a predicted class.
+
+### What I implemented
+- Worked with the sonar dataset in a Jupyter notebook for model exploration/training.
+- Used the trained classifier saved in a Pickle artifact for inference.
+- Built a Streamlit form with 60 numerical input fields.
+- Connected the submitted values to the model and displayed the predicted Rock or Mine label.
+
+### Engineering considerations
+The interface expects the full 60-feature input in the model's expected order. The model is an educational demonstration and is not validated for operational naval or safety decisions. Input validation, model evaluation reporting, and explainability would be useful next steps.
+
+### Value demonstrated
+This project demonstrates an end-to-end introductory ML workflow, from a tabular dataset and trained model artifact to an interactive prediction interface.
+
+
 A machine-learning classification project that predicts whether a set of sonar measurements represents a rock or a mine. The repository includes a notebook, the sonar dataset, a serialized trained model, and a Streamlit interface for entering measurements and viewing a prediction.
 
 ## How it works
